@@ -1,7 +1,7 @@
 Welcome to the chicktok wiki!
 
 
-## Custom Input Text Widget
+## Custom Input Text Widget  **ChkTkTextField(),**
 this widget is extending a textfield with standard design and decoration, it imports a decoration from the widget_styles and requires several parameter to modify some properties. 
 ### properties
 1. myLabel as String is for the label of textfield
